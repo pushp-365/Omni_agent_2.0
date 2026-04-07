@@ -8,13 +8,9 @@
 __pycache__/
 *.pyc
 
-# local models
-SLM/
-intent_model/
+
 
 # data files
 *.mp3
 *.data
 
-# logs
-*.log
