@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Chat 1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "make a pdf of explaining what is ai and save it in downloads as ai"
+      },
+      {
+        "role": "assistant",
+        "content": "**Execution Log (8 steps):**\n- `[Step 1]` **open_app** : winword\n- `[Step 2]` **press_keys** : enter\n- `[Step 3]` **type_text** : What is Artificial Intelligence? Artificial Intelligence (AI) refers to the development of computer systems that can perform tasks that would typically require human intelligence, such as visual perception, speech recognition, decision-making, and language translation.\n- `[Step 4]` **press_keys** : ctrl+s\n- `[Step 5]` **wait** : 1.5\n- `[Step 6]` **type_text** : AI\n- `[Step 7]` **wait** : 1.0\n- `[Step 8]` **press_keys** : enter, down\n"
+      }
+    ]
+  }
+]

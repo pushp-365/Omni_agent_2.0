@@ -1,0 +1,20 @@
+# env
+.env
+
+# virtual env
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# local models
+SLM/
+intent_model/
+
+# data files
+*.mp3
+*.data
+
+# logs
+*.log
